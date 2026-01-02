@@ -1,0 +1,43 @@
+{
+  "name": "glasses-normalization",
+  "version": "1.0.0",
+  "description": "AI-powered glasses data normalization pipeline",
+  "main": "dist/server/index.js",
+  "scripts": {
+    "build": "tsc",
+    "build:server": "tsc",
+    "build:client": "cd src/client && npm run build",
+    "dev": "ts-node src/server/index.ts",
+    "dev:client": "cd src/client && npm start",
+    "start": "node dist/server/index.js",
+    "install:all": "npm install && cd src/client && npm install"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "adm-zip": "^0.5.16",
+    "cors": "^2.8.5",
+    "csv-parse": "^6.1.0",
+    "dotenv": "^17.2.3",
+    "express": "^5.2.1",
+    "groq-sdk": "^0.37.0",
+    "multer": "^2.0.2",
+    "uuid": "^11.0.3",
+    "winston": "^3.15.0",
+    "xlsx": "^0.18.5",
+    "zod": "^4.2.1"
+  },
+  "devDependencies": {
+    "@types/adm-zip": "^0.5.7",
+    "@types/cors": "^2.8.19",
+    "@types/csv-parse": "^1.2.5",
+    "@types/express": "^5.0.6",
+    "@types/multer": "^2.0.0",
+    "@types/node": "^25.0.3",
+    "@types/uuid": "^10.0.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  }
+}
